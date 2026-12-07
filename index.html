@@ -6,27 +6,29 @@
 
 <!-- ═══════════ PRIMARY SEO ═══════════ -->
 <title>Kids Game Buzz – Free Online Games for Kids | Fun Learning Games Ages 2–7</title>
-<meta name="description" content="Kids Game Buzz is the buzzing place for free, safe kids games online! Play Tic Tac Toe, Whack-a-Mole, Copy Cat, Color Match, Memory Cards, Balloon Pop, Math Quiz, Word Spelling and more — no download, no sign up needed!">
-<meta name="keywords" content="kids games, free games for kids, toddler games, learning games, children games online, educational games, preschool games, memory game for kids, math games for kids, spelling games for kids, color games, balloon pop game, tic tac toe for kids, whack a mole game, simon says memory game">
+<meta name="description" content="Kids Game Buzz is the buzzing place for free, safe kids games online! Play Tic Tac Toe, Whack-a-Mole, Copy Cat, Color Match, Memory Cards, Balloon Pop, Math Quiz, Word Spelling, a bike racing game for ages 5+ and more — no download, no sign up needed!">
+<meta name="keywords" content="kids games, free games for kids, toddler games, learning games, children games online, educational games, preschool games, memory game for kids, math games for kids, spelling games for kids, color games, balloon pop game, tic tac toe for kids, whack a mole game, simon says memory game, racing games for kids, bike racing game for kids, games for 5 year olds">
 <meta name="author" content="Kids Game Buzz">
 <meta name="robots" content="index, follow">
-<link rel="canonical" href="https://www.kidsgamebuzz.com/">
+<link rel="canonical" href="https://kidsgamebuzz.com/">
 
 <!-- ═══════════ OPEN GRAPH (Facebook, WhatsApp, LinkedIn) ═══════════ -->
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.kidsgamebuzz.com/">
+<meta property="og:url" content="https://kidsgamebuzz.com/">
 <meta property="og:title" content="Kids Game Buzz – Free Online Games for Kids">
 <meta property="og:description" content="Safe, free, and buzzing with fun! Play Tic Tac Toe, Whack-a-Mole, Color Match, Memory Cards, Math Quiz and more at Kids Game Buzz. No sign up needed. Perfect for ages 2–7.">
-<meta property="og:image" content="https://www.kidsgamebuzz.com/og-image.png">
+<meta property="og:image" content="https://kidsgamebuzz.com/images/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:site_name" content="Kids Game Buzz">
 <meta property="og:locale" content="en_US">
 
 <!-- ═══════════ TWITTER CARD ═══════════ -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:url" content="https://www.kidsgamebuzz.com/">
+<meta name="twitter:url" content="https://kidsgamebuzz.com/">
 <meta name="twitter:title" content="Kids Game Buzz – Free Online Games for Kids">
 <meta name="twitter:description" content="Safe, free, and buzzing with fun! Learning games for toddlers and young children at Kids Game Buzz. No download needed!">
-<meta name="twitter:image" content="https://www.kidsgamebuzz.com/og-image.png">
+<meta name="twitter:image" content="https://kidsgamebuzz.com/images/og-image.png">
 
 <!-- ═══════════ STRUCTURED DATA (Google Rich Results) ═══════════ -->
 <script type="application/ld+json">
@@ -34,13 +36,8 @@
   "@context": "https://schema.org",
   "@type": "WebSite",
   "name": "Kids Game Buzz",
-  "url": "https://www.kidsgamebuzz.com/",
-  "description": "Free safe online games for toddlers and young children aged 2–7.",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://www.kidsgamebuzz.com/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
+  "url": "https://kidsgamebuzz.com/",
+  "description": "Free safe online games for toddlers and young children aged 2–7, plus racing games for kids 5+."
 }
 </script>
 <script type="application/ld+json">
@@ -48,8 +45,8 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Kids Game Buzz",
-  "url": "https://www.kidsgamebuzz.com/",
-  "logo": "https://www.kidsgamebuzz.com/logo.png",
+  "url": "https://kidsgamebuzz.com/",
+  "logo": "https://kidsgamebuzz.com/images/logo.png",
   "sameAs": []
 }
 </script>
@@ -134,6 +131,20 @@ header { background:var(--navy); padding:0 24px; display:flex; align-items:cente
 .age-tag { display:inline-block; margin-top:8px; background:var(--yellow); color:var(--navy); font-weight:800; font-size:.72rem; padding:2px 10px; border-radius:99px; }
 .play-btn { display:block; margin-top:10px; background:var(--coral); color:#fff; font-family:'Fredoka One',cursive; font-size:1rem; border:none; border-radius:12px; padding:7px 0; width:100%; cursor:pointer; transition:background .15s,transform .1s; }
 .play-btn:hover { background:#E64A19; transform:scale(1.03); }
+
+/* AGE SECTIONS */
+.age-nav { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:0 0 20px; }
+.age-nav a { text-decoration:none; font-family:'Fredoka One',cursive; font-size:1rem; color:var(--navy); background:#fff; border:3px solid var(--sky); border-radius:99px; padding:6px 18px; box-shadow:0 3px 8px rgba(0,0,0,.08); transition:transform .15s,background .15s; }
+.age-nav a:hover { transform:translateY(-2px); background:#E1F5FE; }
+.age-nav a.race { border-color:var(--coral); }
+.age-nav a.race:hover { background:#FBE9E7; }
+.section-title[id] { scroll-margin-top:16px; }
+.section-sub { color:#5C6BC0; font-weight:700; margin:-10px 0 16px; }
+.card-header.race { background:linear-gradient(135deg,#FFE0B2,#FF8A65); }
+.card-header.soon { background:linear-gradient(135deg,#ECEFF1,#CFD8DC); }
+.age-tag.big { background:var(--coral); color:#fff; }
+.game-card.soon-card { cursor:default; opacity:.8; }
+.game-card.soon-card:hover { transform:none; box-shadow:0 6px 20px rgba(0,0,0,.10); border-color:transparent; }
 
 /* COMING SOON */
 .coming-soon { text-align:center; padding:28px 20px; background:rgba(255,255,255,.6); border-radius:var(--radius); margin-bottom:32px; }
@@ -309,7 +320,12 @@ footer a { color:var(--sky); text-decoration:none; }
     <button id="sound-toggle-btn" onclick="toggleSound()">ON</button>
   </div>
 
-  <div class="section-title">🕹️ Pick a Game!</div>
+  <nav class="age-nav" aria-label="Game sections">
+    <a href="#little-kids">🧸 Little Kids (2–7)</a>
+    <a href="#big-kids" class="race">🏁 Ages 5+ · Racing</a>
+  </nav>
+
+  <div class="section-title" id="little-kids">🕹️ Pick a Game!</div>
   <div class="game-grid">
 
     <div class="game-card" onclick="openGame('color')">
@@ -420,6 +436,31 @@ footer a { color:var(--sky); text-decoration:none; }
         <p>Watch the colors light up, then repeat the pattern!</p>
         <span class="age-tag">Ages 4–7</span>
         <button class="play-btn">▶ Play Now</button>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="section-title" id="big-kids">🏁 Big Kids · Ages 5+ · Racing</div>
+  <p class="section-sub">Ready, set, go! Racing games for big kids. Try <a href="/bike-racing-game.html">Bumpy Bike Dash, our free bike racing game</a>.</p>
+  <div class="game-grid">
+
+    <div class="game-card" onclick="openGame('bike')">
+      <div class="card-header race"><span class="card-icon">🚲</span></div>
+      <div class="card-body">
+        <h3>Bumpy Bike Dash</h3>
+        <p>Ride over the bumps, grab the stars and race Robo to the flag!</p>
+        <span class="age-tag big">Ages 5+</span>
+        <button class="play-btn">▶ Play Now</button>
+      </div>
+    </div>
+
+    <div class="game-card soon-card">
+      <div class="card-header soon"><span class="card-icon">🏎️</span></div>
+      <div class="card-body">
+        <h3>More Races Soon!</h3>
+        <p>Cars, balloons and boats are warming up at the start line.</p>
+        <span class="age-tag big">Ages 5+</span>
       </div>
     </div>
 
@@ -582,16 +623,41 @@ function openGame(id) {
     ttt:      { title:'⭕ Tic Tac Toe',        render: renderTTT },
     mole:     { title:'🐹 Whack-a-Mole',       render: renderMole },
     simon:    { title:'🐵 Copy Cat',           render: renderSimon },
+    bike:     { title:'🚲 Bumpy Bike Dash',    render: loadGameScript('games/bike-race.js', 'renderBikeRace', 'bike'), race: true },
   };
   const g = games[id];
+  runGameCleanup();
   document.getElementById('modal-title').textContent = g.title;
+  document.getElementById('modal-box').classList.toggle('modal-race', !!g.race);
+  document.getElementById('modal').classList.toggle('race-open', !!g.race);
   const body = document.getElementById('modal-body');
   body.innerHTML = '';
+  body.dataset.game = id;
   g.render(body);
 }
 function closeGame() {
   document.getElementById('modal').classList.remove('open');
   clearGameTimers();
+  runGameCleanup();
+}
+// Bigger games live in their own files and load only when opened.
+function loadGameScript(src, fnName, id) {
+  return function(el) {
+    if (window[fnName]) return window[fnName](el);
+    el.innerHTML = '<div class="game-feedback">Loading… 🏁</div>';
+    const s = document.createElement('script');
+    s.src = src;
+    s.onload = () => { if (el.dataset.game === id && window[fnName]) window[fnName](el); };
+    s.onerror = () => {
+      s.remove();
+      el.innerHTML = '<div class="game-feedback feedback-bad">Oops! The game could not load. Please try again.</div>';
+    };
+    document.head.appendChild(s);
+  };
+}
+function runGameCleanup() {
+  if (typeof window._gameCleanup === 'function') window._gameCleanup();
+  window._gameCleanup = null;
 }
 function handleOverlayClick(e) {
   if (e.target === document.getElementById('modal')) closeGame();
